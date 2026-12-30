@@ -1,0 +1,15 @@
+﻿color,id_parada,nom_parada,nom_ruta,num_ruta,orden_ruta,lon,lat,geometry_type
+#11b4d4,1608,C-69 x 86 Col. Centro_1608,,108,6,-89.640174,20.963559,Point
+#d4113a,1608,C-69 x 86 Col. Centro_1608,,109,6,-89.640174,20.963559,Point
+#11d44a,1169,Iglesia de Chuburna Hidalgo_1169,,78,46,-89.632122,21.012286,Point
+#11d463,1169,Iglesia de Chuburna Hidalgo_1169,,82,20,-89.632122,21.012286,Point
+#d41111,13,C-54 x 127 Col. San Jose Tecoh_13,,4,13,-89.626696,20.926363,Point
+#11d4cd,13,C-54 x 127 Col. San Jose Tecoh_13,,6,13,-89.626696,20.926363,Point
+#c411d4,885,Paseo 60_885,,73,7,-89.620134,20.983878,Point
+#11d463,885,Paseo 60_885,,82,7,-89.620134,20.983878,Point
+#d4113a,885,Paseo 60_885,,69,7,-89.620128,20.983883,Point
+#29d411,885,Paseo 60_885,,74,7,-89.620128,20.983883,Point
+#d46b11,747,Gran Corredor Turistico-Gastronomico_747,,61,68,-89.614689,20.974422,Point
+#11d4cd,747,Gran Corredor Turistico-Gastronomico_747,,64,61,-89.614689,20.974422,Point
+#1172d4,745,C-50 x 35 Fracc. La Huerta_745,,55,76,-89.612667,20.982223,Point
+#d41111,745,C-50 x 35 Fracc. La Huerta_745,,63,64,-89.612667,20.982223,Point

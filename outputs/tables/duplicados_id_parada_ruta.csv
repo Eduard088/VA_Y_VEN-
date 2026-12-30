@@ -1,0 +1,35 @@
+﻿color,id_parada,nom_parada,nom_ruta,num_ruta,orden_ruta,lon,lat,geometry_type
+#d41111,104,C-189 x 84 Col. Dzununcan_104,,4,42,-89.650098,20.89271,Point
+#d41111,104,C-189 x 84 Col. Dzununcan_104,,4,43,-89.651216,20.894022,Point
+#42d411,1150,C-22B X 7-A Fracc Chuburna Inn II_1150,,76,21,-89.635521,21.022464,Point
+#42d411,1150,Parque Las Bugambilias de Chuburna_1150,,76,22,-89.635527,21.026182,Point
+#d4113a,128,Escuela de Manejo Yucatan_128,,11,9,-89.625602,20.937708,Point
+#d4113a,128,Escuela de Manejo Yucatan_128,,11,46,-89.625557,20.937705,Point
+#d46b11,1663,C-22 x 53 Fracc. Juan Pablo II_1663,,104,23,-89.678273,20.963266,Point
+#d46b11,1663,C-22 x 53 Fracc. Juan Pablo II_1663,,104,27,-89.678096,20.963244,Point
+#11b4d4,1881,Maquiladoras Av. Aviacion_1881,,108,18,-89.658483,20.943389,Point
+#11b4d4,1881,Maquiladoras Av. Avicion_1881,,108,82,-89.658606,20.943029,Point
+#11d422,1887,Citibanamex Itzaes_1887,,114,9,-89.644868,20.953481,Point
+#11d422,1887,Citibanamex Izaes_1887,,114,41,-89.645224,20.952618,Point
+#d41162,1940,Jardines del Recuerdo_1940,,113,32,-89.648496,20.942106,Point
+#d41162,1940,Jardines del Recuerdo_1940,,113,33,-89.648022,20.939329,Point
+#11b4d4,215,C-50 x 167 Col. Plan de Ayala Sur_215,,10,22,-89.618881,20.906992,Point
+#11b4d4,215,C-50 x 173 Col. Plan de Ayala Sur_215,,10,23,-89.619122,20.903634,Point
+#9c11d4,2627,C-49 x 6 Sur Col. Salvador Alvarado Sur_2627,Vicente Solís - Cecilio Chi - Boom,21,16,-89.594668,20.934389,Point
+#9c11d4,2627,C-49 x 6 Surr Col. Salvador Alvarado Sur_2627,Vicente Solís - Cecilio Chi - Boom,21,31,-89.594625,20.934557,Point
+#d45211,3141,C-35 x 8 Col. San Nicolas_3141,,49,15,-89.587298,20.99131,Point
+#d45211,3141,C-35 x 8 Col. San Nicolas_3141,,49,71,-89.587199,20.991429,Point
+#11d48b,3161,Facultad de Antopologia UADY_3161,,112,29,-89.559417,21.026649,Point
+#11d48b,3161,Facultad de Antropologia UADY_3161,,112,35,-89.55929,21.026542,Point
+#11d463,556,C-8-C x 21 Kanasín_556,Kanasin -Naranjos 2,28,39,-89.545985,20.927682,Point
+#11d463,556,C-21 x 4 Kanasín_556,Kanasin -Naranjos 2,28,32,-89.538276,20.925127,Point
+#11d463,588,Deportivo CROC_588,Kanasin -Naranjos 2,28,16,-89.578492,20.943216,Point
+#11d463,588,Deportivo CROC_588,Kanasin -Naranjos 2,28,61,-89.601615,20.955566,Point
+#d41111,82,C-86 x 173-A Col. Emiliano Zapata Sur III_82,,4,49,-89.648998,20.904858,Point
+#d41111,82,C-86 x 175-A Col. Emiliano Zapata Sur III_82,,4,48,-89.649223,20.903732,Point
+#d41111,829,La Isla Merida_829,,63,35,-89.597361,21.058752,Point
+#d41111,829,Residencial Cocoyoles_829,,63,38,-89.600427,21.046926,Point
+#d41111,85,R4 C-58 x 67 y 69 Col. Centro_85,,4,1,-89.62266,20.963056,Point
+#d41111,85,Escuela Lazaro Cardenas del Rio_85,,4,16,-89.634793,20.926206,Point
+#c411d4,951,Secretaria de Desarrollo Sustentable_951,,73,3,-89.624663,20.973225,Point
+#c411d4,951,Secretaria de Desarrollo Sustentable_951,,73,3,-89.624655,20.973234,Point
